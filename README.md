@@ -1,7 +1,8 @@
 # Automated Shift Handover & Task Management Dashboard
 
-**Role:** Automation Specialist & Operations Lead  
+**Role:** Warehouse Supervisor  
 **Timeline:** 2025 – 2026  
+*(This is my own rebuild of the tool. It contains no company data.)*
 
 ---
 
